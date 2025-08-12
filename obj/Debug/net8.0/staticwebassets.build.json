@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "4fZgWDAYd1OnPlnhqCrnjCFuCLw5sTRTIlnetsc6W6Q=",
+  "Source": "TransferHubAPI",
+  "BasePath": "_content/TransferHubAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,6 @@
+@TransferHubAPI_HostAddress = http://localhost:5272
+
+GET {{TransferHubAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
